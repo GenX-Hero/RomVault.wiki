@@ -1,3 +1,14 @@
+<div align=center>
+<img width="1059" height="115" alt="romvault logo" src="https://github.com/user-attachments/assets/ae3cd18f-f747-47c8-884d-7f9dcd6ddb8d" />
+
+**A modular command-line tool for managing, organizing, and tracking ROM collections.**
+
+[![GPL-3.0 License](https://img.shields.io/badge/License-GPLv3-blue.svg)](LICENSE)
+[![GitHub Workflow Status](https://img.shields.io/badge/status-active-success.svg)]()
+[![WSL Compatible](https://img.shields.io/badge/WSL-ready-orange.svg)]()
+
+</div>
+
 # 🏛️ Welcome to the RomVault Wiki!
 
 Welcome to the official documentation for **RomVault** — the ultimate command-line companion for retro-gaming enthusiasts and collectors. 
