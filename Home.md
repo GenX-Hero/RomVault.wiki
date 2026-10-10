@@ -1,0 +1,19 @@
+# 🏛️ Welcome to the RomVault Wiki!
+
+Welcome to the official documentation for **RomVault** — the ultimate command-line companion for retro-gaming enthusiasts and collectors. 
+
+If you are looking to bring order to your massive ROM collections, automate the tedious triage process, and keep your emulation frontend perfectly synced without breaking a sweat, you are in the right place.
+
+### 👾 What is RomVault?
+RomVault is an independent, lightweight, and highly efficient ROM management utility. Built to work seamlessly alongside **ES-DE (EmulationStation Desktop Edition)**, it helps you parse, audit, and organize your games using an advanced tier-based staging system (T1-T5) and a bulletproof triple-source cross-check engine. 
+
+Whether you are managing a few dozen classic games or a massive library of tens of thousands of titles, RomVault keeps your collection clean, your metadata safe, and your terminal strictly at 80x24.
+
+---
+
+### 🧭 Where to start?
+Use the sidebar on the right to navigate through the documentation, or jump directly to one of the main sections below:
+
+* ⚙️ **[[Initial Setup and Configuration]]**: Learn how to configure your `romvault.cfg` file, set up your language JSON, and prepare your staging folders.
+* 🚦 **[[Core Workflows]]**: Master the T1-T5 staging triage, the incremental database sync, and the Rom Manager cross-check engine.
+* 🏗️ **[[Architecture and Integrations]]**: Deep dive into how RomVault interacts with ES-DE's XML files, upcoming RetroAchievements integrations, and its safe read-only philosophy.
