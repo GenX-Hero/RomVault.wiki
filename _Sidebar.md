@@ -1,5 +1,3 @@
-[[_Header]]
-
 ### 📚 Menu
 * 🏠 [[Home]]
 * ⚙️ [[Initial Setup and Configuration]]
