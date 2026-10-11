@@ -25,8 +25,8 @@ In standard digital preservation and cataloging (such as No-Intro or TOSEC forma
 
 <p align="justify">
 During the Staging triage, RomVault uses these tags to calculate a **Heuristic Score** for each ROM. This score is used exclusively for Tiers 2, 3, and 4 to determine if a newly added ROM is a *potential upgrade* compared to a ROM you already have in your existing collection. 
-
 **Important:** RomVault will *never* automatically overwrite or delete your existing ROMs. The score simply helps organize the Staging folders, putting you one step in the right direction. The final decision to accept a potential upgrade and move the file is always left to your manual inspection.
+</p>
 
 ### 🛠️ Modifying the Weights
 Out of the box, RomVault is configured to give the highest priority to Italian and European ROMs. However, you can easily customize this behavior to prioritize USA, English, or any other regional tags you prefer.
