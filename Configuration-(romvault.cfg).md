@@ -11,32 +11,46 @@
 
 # ⚙️ Configuration (`romvault.cfg`)
 
-RomVault operates on a strict decoupled-configuration philosophy. You will never need to edit the core Python script to adjust paths or settings. Everything is handled via the `romvault.cfg` file located in the root directory.
+RomVault operates on a strict decoupled-configuration philosophy. You will [**(almost)**](Cleaning-&-Auditing-Utilities#customizing-heuristic-scores) never need to edit the core Python script to adjust paths or settings. Everything is handled via the `romvault.cfg` file located in the root directory.
 
 ### 📝 Basic Structure
-The configuration file uses a standard INI format. Open `romvault.cfg` with your favorite text editor (e.g., `nano`, `vim`, or Notepad) and customize the parameters to match your system architecture.
+The configuration file uses a standard JSON format. Assuming you copied or renamed the `romvault.cfg.example` with the proper `romvault.cfg` name, open `romvault.cfg` with your favorite text editor (e.g., `vim`, `nano`, or Notepad) and customize the parameters to match your system architecture.
 
-```ini
-[Paths]
-gamelists_directory = /path/to/ES-DE/gamelists
-roms_root_directory = /path/to/your/roms
-staging_workspace = /path/to/RomVault/staging
-
-[Settings]
-interface_language = en
-log_verbosity = INFO
+```json
+{
+    "VAR_ROMS_DIR"       : "/mnt/d/ES-DE/ROMs/",
+    "VAR_GAMELIST_DIR"   : "/mnt/d/ES-DE/ES-DE/gamelists/",
+    "VAR_INCOMING_DIR"   : "/mnt/d/romvault/incoming/",
+    "VAR_REPORT_DIR"     : "/mnt/d/romvault/reports/",
+    "VAR_GSHEET_EXPORT"  : "true",
+    "VAR_GSHEET_NAME"    : "Rom ES-DE",
+    "LANGUAGE"           : "en"
+}
 ```
+
+---
+
+> ⚠️ **Windows Users Note (CRLF vs LF)**
+> If you edit `romvault.cfg` directly from Windows using basic text editors (like Notepad), the file will likely be saved with Windows line endings (`CRLF`). Since RomVault runs in a POSIX environment (WSL/Linux/macOS), it strictly requires Unix line endings (`LF`).
+> 
+> If you encounter parsing errors, convert the file natively inside your WSL/Linux terminal using one of these commands:
+> * **Using `sed`:** `sed -i 's/\r$//' romvault.cfg`
+> * **Using `vim`:** Open the file, type `:set ff=unix` and save with `:wq`
+
+---
 
 ### 📂 Core Parameters Explained
 
-**`[Paths]` Section:**
-* `gamelists_directory`: The absolute or relative path to your ES-DE `gamelists` folder. RomVault parses the metadata XMLs inside this directory in **strict read-only mode** to cross-reference your collection.
-* `roms_root_directory`: The root folder where your final, playable ROMs are stored and read by your frontend.
-* `staging_workspace`: The dedicated workspace folder where RomVault will perform T1-T5 triage, extraction, and validation before moving clean files to your main ROM directory.
-
-**`[Settings]` Section:**
-* `interface_language`: Defines the interface localization. Set to `en` for English or `it` for Italian. RomVault will look for the corresponding `lang_<language>.json` file in its directory.
-* `log_verbosity`: Determines terminal output verbosity (`DEBUG`, `INFO`, `WARNING`, `ERROR`). Set to `INFO` for standard daily usage, or `DEBUG` if you need deep troubleshooting during cross-check operations.
+| Parameter | Description |
+| :--- | :--- |
+| `VAR_ROMS_DIR` | The absolute path to the root folder where your final, playable ROMs are stored and read by your ES-DE frontend. |
+| `VAR_GAMELIST_DIR` | The absolute path to your ES-DE `gamelists` folder. RomVault parses the metadata XMLs inside this directory in **strict read-only mode** to cross-reference your collection. |
+| `VAR_INCOMING_DIR` | The dedicated staging workspace where RomVault will perform triage, extraction, and validation, moving files into a tiered folder structure (T1-T5) for quicker and easier manual inspection and final deployment. |
+| `VAR_REPORT_DIR` | The directory where RomVault will generate and save persistent log reports (including database synchronization changes, triage results, and other auditing operations). |
+| `VAR_GSHEET_EXPORT` | Set to `"true"` to enable the optional private Google Sheets inventory export, or `"false"` to disable it. *(Note: Requires the `gspread` library).* See the **[[Google API & Cloud Sync]]** page for the full setup guide. |
+| `VAR_GSHEET_NAME` | The exact name of the target Google Sheet document. **Important:** The spreadsheet must be created manually (empty) beforehand and shared with your dedicated Google Service Account. See the **[[Google API & Cloud Sync]]** page for the full setup guide. |
+| `LANGUAGE` | Defines the interface localization. Set to `"en"` for English or `"it"` for Italian. RomVault will look for the corresponding `lang_<language>.json` file.  See the **[[Localization (Language JSON)]]** page for more details about this file. |
 
 ---
-*Once your configuration is saved, you can learn more about how to expand the interface languages in the **[[Localization (Language JSON)]]** section.*
+*Once your configuration is saved, you are ready to use RomVault! 
+You can launch the application by running `./romvault.py` *(make sure it has execution permissions, or assign them using `chmod +x ./romvault.py`)*. From here, you can refer to the **[[Main Menu]]** page to understand the core features, or you can learn more about how to expand the interface languages in the **[[Localization (Language JSON)]]** section.*
