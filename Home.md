@@ -25,6 +25,6 @@ Whether you are managing a few dozen classic games or a massive library of tens 
 ### 🧭 Where to start?
 Use the sidebar on the right to navigate through the documentation, or jump directly to one of the main sections below:
 
-* ⚙️ **[[Initial Setup and Configuration]]**: Learn how to configure your `romvault.cfg` file, set up your language JSON, and prepare your staging folders.
+* ⚙️ **[[Requirements & Installation]]**: Learn how to install and configure your `RomVault` installation, set up your `romvault.cfg` and learn the workflow to start using the program.
 * 🚦 **[[Core Workflows]]**: Master the T1-T5 staging triage, the incremental database sync, and the Rom Manager cross-check engine.
 * 🏗️ **[[Architecture and Integrations]]**: Deep dive into how RomVault interacts with ES-DE's XML files, upcoming RetroAchievements integrations, and its safe read-only philosophy.
