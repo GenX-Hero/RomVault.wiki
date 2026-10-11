@@ -4,7 +4,7 @@
 ### 🚀 Getting Started
 * 📦 [[Requirements & Installation]]
 * ⚙️ [[Configuration (romvault.cfg)]]
-* 🌍 [[Localization (Language JSON)]]
+* 🔄 [[The RomVault Workflow]]
 
 ### 🚦 The Staging System (T1-T5)
 * 🧠 [[Understanding the Tiers]]
@@ -23,3 +23,6 @@
 * 📖 [[Read-Only Philosophy]]
 * 🧩 [[ES-DE & ScreenScraper Integration]]
 * 📝 [[Troubleshooting & Logs]]
+
+### 🤝 **Community & Contributing**
+* 🌍 [[Localization (Language JSON)]]
