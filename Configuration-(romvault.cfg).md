@@ -11,7 +11,7 @@
 
 # ⚙️ Configuration (`romvault.cfg`)
 
-RomVault operates on a strict decoupled-configuration philosophy. You will [**(almost)**](Cleaning-&-Auditing-Utilities#customizing-heuristic-scores) never need to edit the core Python script to adjust paths or settings. Everything is handled via the `romvault.cfg` file located in the root directory.
+RomVault operates on a strict decoupled-configuration philosophy. You will [(almost)](Customizing-Triage-Weights) never need to edit the core Python script to adjust paths or settings. Everything is handled via the `romvault.cfg` file located in the root directory.
 
 ### 📝 Basic Structure
 The configuration file uses a standard JSON format. Assuming you copied or renamed the `romvault.cfg.example` with the proper `romvault.cfg` name, open `romvault.cfg` with your favorite text editor (e.g., `vim`, `nano`, or Notepad) and customize the parameters to match your system architecture.
