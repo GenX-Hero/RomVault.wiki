@@ -24,13 +24,16 @@ In standard digital preservation and cataloging (such as No-Intro or TOSEC forma
 ### 🧠 How the Heuristic Engine Works
 
 <p align="justify">
-During the Staging triage, RomVault uses these tags to calculate a **Heuristic Score** for each ROM. This score is used exclusively for Tiers 2, 3, and 4 to determine if a newly added ROM is a *potential upgrade* compared to a ROM you already have in your existing collection. 
+During the Staging triage, RomVault uses these tags to calculate a **Heuristic Score** for each ROM. This score is used exclusively for Tiers 2, 3, and 4 to determine if a newly added ROM is a *potential upgrade* compared to a ROM you already have in your existing collection.
+</p">
+<p align="justify">
 **Important:** RomVault will *never* automatically overwrite or delete your existing ROMs. The score simply helps organize the Staging folders, putting you one step in the right direction. The final decision to accept a potential upgrade and move the file is always left to your manual inspection.
 </p>
 
 ### 🛠️ Modifying the Weights
+<p align="justify">
 Out of the box, RomVault is configured to give the highest priority to Italian and European ROMs. However, you can easily customize this behavior to prioritize USA, English, or any other regional tags you prefer.
-
+</p>
 Open the `romvault.py` file with a text editor. Near the top of the script (just after the global variables), you will find the `DICT_SCORING_RULES` array:
 </p>
 
@@ -82,8 +85,11 @@ If you want to prioritize USA releases over European ones, simply edit the regex
 ---
 
 ### ⚠️ A Word of Caution: Backup Before You Tweak!
+<p align="justify">
 You are highly encouraged to experiment with these values, add new regex rules, and tailor the heuristic engine to your exact needs. However, since you are directly editing the core Python script, **always make a backup copy of `romvault.py` before making any changes**. If a syntax error or a broken regex causes the script to crash, you can simply restore your backup and start fresh.
+</p>
 
+<p align="justify">
 > 🚀 **Roadmap Sneak Peek (v2.0):** 
 > We are well aware that editing the core script is not ideal. In a future major update, we plan to extract this entire heuristic weighting system into an external configuration file (e.g., a `.json` or `.map` file). This will make tweaking the rules completely safe and fully detached from the main Python logic. Stay tuned!
 </p>
