@@ -4,6 +4,7 @@
 ### 🚀 Getting Started
 * 📦 [[Requirements & Installation]]
 * ⚙️ [[Configuration (romvault.cfg)]]
+* ⚖️ [[Customizing Triage Weights]]
 * 🔄 [[The RomVault Workflow]]
 
 ### 🚦 The Staging System (T1-T5)
