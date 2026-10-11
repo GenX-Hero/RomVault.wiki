@@ -10,7 +10,7 @@
 </div>
 
 # ⚖️ Customizing Triage Weights (Heuristics)
-
+<p align="justify">
 ### 📌 Premise: Cartridge-Based Systems and Tags
 Currently, RomVault is highly optimized for **cartridge-based systems**. In the emulation ecosystem, the standard expectation for these platforms is a compressed archive (`.zip` or `.7z`) containing a single binary ROM file. RomVault automatically identifies valid files using an internal dictionary (`DICT_EXPECTED_EXTENSIONS`) based on the standard extensions recognized by RetroArch and ES-DE (e.g., `.nes`, `.sfc`, `.md`, etc.).
 
@@ -81,3 +81,4 @@ You are highly encouraged to experiment with these values, add new regex rules, 
 
 > 🚀 **Roadmap Sneak Peek (v2.0):** 
 > We are well aware that editing the core script is not ideal. In a future major update, we plan to extract this entire heuristic weighting system into an external configuration file (e.g., a `.json` or `.map` file). This will make tweaking the rules completely safe and fully detached from the main Python logic. Stay tuned!
+</p>
