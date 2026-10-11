@@ -80,7 +80,9 @@ DICT_SCORING_RULES = [
 ```
 
 **How to customize:**
+<p align="justify">
 If you want to prioritize USA releases over European ones, simply edit the regex strings or swap the `weight` values. For example, you can change the Priority 1 pattern to `r'\([^)]*\b(usa\vert{}world\vert{}en)\b[^)]*\)'` and move `europe` to Priority 2.
+</p>
 
 ---
 
@@ -89,7 +91,6 @@ If you want to prioritize USA releases over European ones, simply edit the regex
 You are highly encouraged to experiment with these values, add new regex rules, and tailor the heuristic engine to your exact needs. However, since you are directly editing the core Python script, **always make a backup copy of `romvault.py` before making any changes**. If a syntax error or a broken regex causes the script to crash, you can simply restore your backup and start fresh.
 </p>
 
-<p align="justify">
+
 > 🚀 **Roadmap Sneak Peek (v2.0):** 
-> We are well aware that editing the core script is not ideal. In a future major update, we plan to extract this entire heuristic weighting system into an external configuration file (e.g., a `.json` or `.map` file). This will make tweaking the rules completely safe and fully detached from the main Python logic. Stay tuned!
-</p>
+> <p align="justify">We are well aware that editing the core script is not ideal. In a future major update, we plan to extract this entire heuristic weighting system into an external configuration file (e.g., a `.json` or `.map` file). This will make tweaking the rules completely safe and fully detached from the main Python logic. Stay tuned!</p>
