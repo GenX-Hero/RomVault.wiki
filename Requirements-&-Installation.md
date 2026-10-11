@@ -17,7 +17,7 @@ RomVault is designed to be lightweight and non-intrusive. It does not require co
 To run RomVault successfully, your system must meet the following baseline requirements:
 
 * **Working ES-DE Installation:** You must have a functional installation of [ES-DE (EmulationStation Desktop Edition)](https://es-de.org/). 
-  * *Windows Users:* We highly recommend using the **Portable version** of ES-DE for Windows, paired with **WSL (Windows Subsystem for Linux)** to run RomVault's Python environment. This keeps your OS clean and allows RomVault to utilize native Linux paths and tools efficiently.
+  * <p align="justify">*Windows Users:* We highly recommend using the **Portable version** of ES-DE for Windows, paired with **WSL (Windows Subsystem for Linux)** to run RomVault's Python environment. This keeps your OS clean and allows RomVault to utilize native Linux paths and tools efficiently.</p>
 * **Python 3:** Python 3.8 or higher installed on your system (or within your WSL environment).
 * **Direct File System Access:** RomVault needs direct, local access to your ROM directories and your ES-DE `/gamelists/` folder. If you are running RomVault via WSL or a remote mount, ensure these paths are properly mounted and accessible natively via the file system.
 
