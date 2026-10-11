@@ -10,6 +10,7 @@
 </div>
 
 # ⚖️ Customizing Triage Weights (Heuristics)
+
 <p align="justify">
 ### 📌 Premise: Cartridge-Based Systems and Tags
 Currently, RomVault is highly optimized for **cartridge-based systems**. In the emulation ecosystem, the standard expectation for these platforms is a compressed archive (`.zip` or `.7z`) containing a single binary ROM file. RomVault automatically identifies valid files using an internal dictionary (`DICT_EXPECTED_EXTENSIONS`) based on the standard extensions recognized by RetroArch and ES-DE (e.g., `.nes`, `.sfc`, `.md`, etc.).
@@ -18,8 +19,11 @@ In standard digital preservation and cataloging (such as No-Intro or TOSEC forma
 * **Region/Language:** `(USA)`, `(Europe)`, `(Japan)`
 * **Revisions:** `(Rev 1)`, `(v1.2)`
 * **Status:** `(Hack)`, `(Beta)`, `(Proto)`
+</p>
 
 ### 🧠 How the Heuristic Engine Works
+
+<p align="justify">
 During the Staging triage, RomVault uses these tags to calculate a **Heuristic Score** for each ROM. This score is used exclusively for Tiers 2, 3, and 4 to determine if a newly added ROM is a *potential upgrade* compared to a ROM you already have in your existing collection. 
 
 **Important:** RomVault will *never* automatically overwrite or delete your existing ROMs. The score simply helps organize the Staging folders, putting you one step in the right direction. The final decision to accept a potential upgrade and move the file is always left to your manual inspection.
@@ -28,6 +32,7 @@ During the Staging triage, RomVault uses these tags to calculate a **Heuristic S
 Out of the box, RomVault is configured to give the highest priority to Italian and European ROMs. However, you can easily customize this behavior to prioritize USA, English, or any other regional tags you prefer.
 
 Open the `romvault.py` file with a text editor. Near the top of the script (just after the global variables), you will find the `DICT_SCORING_RULES` array:
+</p>
 
 ```python
 # TRIAGE HEURISTIC SCORING CONFIGURATION
