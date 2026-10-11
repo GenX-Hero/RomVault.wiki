@@ -94,3 +94,9 @@ You are highly encouraged to experiment with these values, add new regex rules, 
 
 > 🚀 **Roadmap Sneak Peek (v2.0):** 
 > <p align="justify">We are well aware that editing the core script is not ideal. In a future major update, we plan to extract this entire heuristic weighting system into an external configuration file (e.g., a `.json` or `.map` file). This will make tweaking the rules completely safe and fully detached from the main Python logic. Stay tuned!</p>
+
+---
+
+<p align="justify">
+With this, you have all the information needed to tailor your RomVault setup. We can now move on to a comprehensive overview of [[The RomVault Workflow]].
+</p>
