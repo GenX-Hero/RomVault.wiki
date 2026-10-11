@@ -45,9 +45,16 @@ Depending on the current state of your frontend, follow one of these two paths:
 
 This is the standard loop for processing newly downloaded, unverified ROMs. Place all your new files into your `VAR_INCOMING_DIR` (Staging workspace), then follow this sequence:
 
-1. **RomVault:** Run `[Option 2-1] - Incremental Database Sync` (to ensure your DB is perfectly aligned with any recent changes made directly in ES-DE).
-2. **RomVault:** Run `[Option 4-2] - Deep Audit` (to validate any recently added files and refresh the checksums).
+1. **RomVault:** Run `[Option 2-1] - Incremental Database Sync` to ensure your DB is perfectly aligned with any recent changes made directly in ES-DE.
+2. **RomVault:** Run `[Option 4-2] - Deep Audit` to validate any recently added files and refresh the checksums.
 3. **RomVault:** Run `[Option 4-3] - Triage` to process and evaluate the new ROMs in your Staging folder.
 4. **Manual Check:** Review the Staging tiers. Move all the perfect matches (`T1`) and any manually verified/accepted files (`T2` and `T3`) into your main ES-DE ROM directory.
 5. **ES-DE:** Launch the frontend and scrape the newly added ROMs to download their media and metadata.
 6. **RomVault:** Run `[Option 2-1] - Incremental Database Sync` one last time to update the database with the newly scraped information.
+
+---
+
+### ☁️ Phase 3: Cloud & Google Sheets Sync (Optional)
+*(Requires Google Cloud integration; see the **[[Google API & Cloud Sync]]** page for setup).*
+
+1. **RomVault:** Run `[Option 3] - Sync Google Sheet` - to export your ROM database into a clean, readable Google Sheet for easy browsing outside the local environment.
