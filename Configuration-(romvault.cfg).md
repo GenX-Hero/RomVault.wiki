@@ -52,8 +52,6 @@ The configuration file uses a standard JSON format. Assuming you copied or renam
 | `LANGUAGE` | Defines the interface localization. Set to `"en"` for English or `"it"` for Italian. RomVault will look for the corresponding `lang_<language>.json` file.  See the **[[Localization (Language JSON)]]** page for more details about this file. |
 
 ---
-*Once your configuration is saved, you are ready to use RomVault! 
-You can launch the application by running `./romvault.py` *(make sure it has execution permissions, or assign them using `chmod +x ./romvault.py`)*. From here, you can refer to the **[[Main Menu]]** page to understand the core features, or you can learn more about how to expand the interface languages in the **[[Localization (Language JSON)]]** section.*
 
 *Once your configuration is saved, you are ready to launch RomVault! Make sure the script has execution permissions, or assign them using:
 
@@ -61,4 +59,4 @@ You can launch the application by running `./romvault.py` *(make sure it has exe
 chmod +x ./romvault.py
 ```
 
-You can then start the application by running `./romvault.py`. From here, you can proceed to fine-tune how the engine evaluates your files by checking out [[Customizing Triage Weights]], or explore the [[The RomVault Workflow]] to start managing your collection.
+You can then start the application by running `./romvault.py`. From here, you can proceed to fine-tune how the engine evaluates your files by checking out [[Customizing Triage Weights]], or explore the [[The RomVault Workflow]] to start managing your collection.*
