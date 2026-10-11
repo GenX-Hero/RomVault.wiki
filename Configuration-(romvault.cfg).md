@@ -54,3 +54,11 @@ The configuration file uses a standard JSON format. Assuming you copied or renam
 ---
 *Once your configuration is saved, you are ready to use RomVault! 
 You can launch the application by running `./romvault.py` *(make sure it has execution permissions, or assign them using `chmod +x ./romvault.py`)*. From here, you can refer to the **[[Main Menu]]** page to understand the core features, or you can learn more about how to expand the interface languages in the **[[Localization (Language JSON)]]** section.*
+
+*Once your configuration is saved, you are ready to launch RomVault! Make sure the script has execution permissions, or assign them using:
+
+```bash
+chmod +x ./romvault.py
+```
+
+You can then start the application by running `./romvault.py`. From here, you can proceed to fine-tune how the engine evaluates your files by checking out [[Customizing Triage Weights]], or explore the [[The RomVault Workflow]] to start managing your collection.
