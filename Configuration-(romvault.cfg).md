@@ -22,6 +22,7 @@ The configuration file uses a standard JSON format. Assuming you copied or renam
     "VAR_GAMELIST_DIR"   : "/mnt/d/ES-DE/ES-DE/gamelists/",
     "VAR_INCOMING_DIR"   : "/mnt/d/romvault/incoming/",
     "VAR_REPORT_DIR"     : "/mnt/d/romvault/reports/",
+    "VAR_HIDDEN_MULTI"   : ".multidisc",
     "VAR_GSHEET_EXPORT"  : "true",
     "VAR_GSHEET_NAME"    : "Rom ES-DE",
     "LANGUAGE"           : "en"
@@ -47,9 +48,10 @@ The configuration file uses a standard JSON format. Assuming you copied or renam
 | `VAR_GAMELIST_DIR` | The absolute path to your ES-DE `gamelists` folder. RomVault parses the metadata XMLs inside this directory in **strict read-only mode** to cross-reference your collection. |
 | `VAR_INCOMING_DIR` | The dedicated staging workspace where RomVault will perform triage, extraction, and validation, moving files into a tiered folder structure (T1-T5) for quicker and easier manual inspection and final deployment. |
 | `VAR_REPORT_DIR` | The directory where RomVault will generate and save persistent log reports (including database synchronization changes, triage results, and other auditing operations). |
+| `VAR_HIDDEN_MULTI` | The hidden directory name where individual media discs of a multi-disc game set are stored when using .m3u playlists. RomVault expects this directory inside the specific system's ROM folder (e.g., /ES-DE/ROMs/psx/.multidisc/). |
 | `VAR_GSHEET_EXPORT` | Set to `"true"` to enable the optional private Google Sheets inventory export, or `"false"` to disable it. *(Note: Requires the `gspread` library).* See the **[[Google API & Cloud Sync]]** page for the full setup guide. |
 | `VAR_GSHEET_NAME` | The exact name of the target Google Sheet document. **Important:** The spreadsheet must be created manually (empty) beforehand and shared with your dedicated Google Service Account. See the **[[Google API & Cloud Sync]]** page for the full setup guide. |
-| `LANGUAGE` | Defines the interface localization. Set to `"en"` for English or `"it"` for Italian. RomVault will look for the corresponding `lang_<language>.json` file.  See the **[[Localization (Language JSON)]]** page for more details about this file. |
+| `LANGUAGE` | Defines the interface localization. Set to "en" for English or "it" for Italian. RomVault will load the corresponding language section from the romvault.lng file. See the **[[Localization (Language JSON)]]** page for more details about this file. |
 
 ---
 
